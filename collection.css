@@ -1,0 +1,345 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+header{
+    width: 22%;
+    background-color: rgb(247, 246, 246);
+
+    height: 100vh;
+
+    position: sticky;
+    top: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 40px;
+}
+
+.primeira-foto{
+    width: 160px;
+    height: 160px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+h1{
+    font-family: "Poppins", sans-serif;
+    font-size: 25px;
+
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+
+h3{
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+
+    color: rgb(88, 88, 88);
+
+    padding-bottom: 7px;
+
+    position: relative;
+}
+
+h3:hover{
+    color: black;
+}
+
+.hv:hover::after{
+    position: absolute;
+
+    content: '';
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    border: solid 0.1px black;
+}
+
+.Home{
+    color: black;
+}
+
+hr{
+    width: 40px;
+
+    position: absolute;
+
+    left: 45%;
+    top: 31%;
+}
+
+input{
+    width: 220px;
+    height: 50px;
+
+    border: 1px solid #ece4d5;
+
+    padding-left: 12px;
+
+    font-size: 16px;
+}
+
+.email{
+    padding-top: 350px;
+}
+
+h4{
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 18px;
+
+    margin-bottom: 10px;
+}
+
+.aviao{
+    width: 27px;
+    height: 27px;
+
+    position: absolute;
+
+    top: 93%;
+    left: 64%;
+}
+
+main{
+    width: 78%;
+}
+
+
+.banner{
+    width: 100%;
+    height: 320px;
+
+    background-color: #c08964;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mini-menu{
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: #c2ab81;
+
+    margin-bottom: 15px;
+}
+
+.titulo{
+    font-family: "Poppins", sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+
+    color: #000;
+}
+
+/* GALERIA */
+
+.galeria{
+    width: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.galeria img{
+    width: 350px;
+    height: 350px;
+
+    object-fit: cover;
+}
+
+/* RODAPÉ */
+
+.sec04{
+    width: 100%;
+    background-color: #1f1f1f;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+
+    padding-top: 75px;
+    padding-bottom: 120px;
+
+    position: relative;
+
+    flex-wrap: wrap;
+}
+
+.coluna{
+    width: 260px;
+}
+
+.coluna h2{
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+.recentFotos{
+    width: 230px;
+
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.recentFotos img{
+    width: 76px;
+    height: 76px;
+
+    object-fit: cover;
+}
+
+.archive{
+    display: flex;
+    justify-content: space-between;
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+
+    color: #999999;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+}
+
+.archive span:last-child{
+    color: white;
+}
+
+.contato p{
+    color: #999999;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+
+    line-height: 28px;
+
+    margin-bottom: 20px;
+}
+
+.copyright{
+    position: absolute;
+
+    bottom: 40px;
+    left: 120px;
+
+    color: #8d8d8d;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 1200px){
+
+    header{
+        width: 30%;
+    }
+
+    main{
+        width: 70%;
+    }
+
+    .galeria img{
+        width: 300px;
+        height: 300px;
+    }
+
+}
+
+@media (max-width: 900px){
+
+    body{
+        flex-direction: column;
+    }
+
+    header{
+        width: 100%;
+        height: auto;
+
+        position: relative;
+
+        padding-bottom: 40px;
+    }
+
+    main{
+        width: 100%;
+    }
+
+    .email{
+        padding-top: 40px;
+    }
+
+    .aviao{
+        display: none;
+    }
+
+    .galeria img{
+        width: 90%;
+        height: auto;
+    }
+
+    .titulo{
+        font-size: 42px;
+        text-align: center;
+    }
+
+    .sec04{
+        gap: 50px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .copyright{
+        position: relative;
+
+        left: 0;
+        bottom: 0;
+
+        margin-top: 50px;
+
+        text-align: center;
+    }
+
+}
